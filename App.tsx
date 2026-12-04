@@ -3,22 +3,22 @@ import { View, Text, Button, Alert } from 'react-native';
 export default function App() {
   return (
     <View>
-      <Text>MI INSTITUCIÓN EDUCATIVA</Text>
-      <Text>¡Bienvenidos a nuestra institución!</Text>
+      <Text>Mi agenda</Text>
+      <Text>Nombre: Tu nombre</Text>
 
       <Button
-        title="Oferta académica"
-        onPress={() => Alert.alert('Oferta académica', 'Aquí encontrarás nuestras carreras y cursos')}
+        title="Clases"
+        onPress={() => Alert.alert('Clases', 'Aquí puedes consultar tus clases')}
       />
 
       <Button
-        title="Horarios"
-        onPress={() => Alert.alert('Horarios', 'Consulta los horarios de clases')}
+        title="Actividades"
+        onPress={() => Alert.alert('Actividades', 'Aquí están tus actividades pendientes')}
       />
 
       <Button
-        title="Contacto"
-        onPress={() => Alert.alert('Contacto', 'Comunícate con nuestra institución')}
+        title="Recordatorios"
+        onPress={() => Alert.alert('Recordatorios', 'No olvides tus tareas y deberes')}
       />
     </View>
   );
